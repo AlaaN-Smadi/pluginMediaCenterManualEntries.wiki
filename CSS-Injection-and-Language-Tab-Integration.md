@@ -22,7 +22,7 @@ The goal of this project is to integrate a language tab into plugins by using SD
 ### Functional Requirements
 - Implement a language tab within the plugin interface
 - Use SDK methods to enable language functionalities
-- Ensure that all text within the plugin can be changed
+- Ensure that all text within the plugin can be translated properly
 - **Maintain compatibility with the existing plugin functionality**
 
 ### Technical Requirements
