@@ -17,7 +17,7 @@ The goal of this project is to integrate CSS injection into plugins by merging a
 ## 2. Language Tab Integration
 
 ### Overview
-The goal of this project is to integrate a language tab into plugins by using SDK methods and bf.string, then update init method. This will allow users to change widget text in the plugin interface. 
+The goal of this project is to integrate a language tab into plugins by using SDK methods and bf.string, then update the init method. This will allow users to change widget text in the plugin interface. 
 
 ### Functional Requirements
 - Implement a language tab within the plugin interface
@@ -28,17 +28,17 @@ The goal of this project is to integrate a language tab into plugins by using SD
 ### Technical Requirements
 - Utilize SDK methods and bf.string to enable language switching
 - Update the init method to load the correct language strings
-- Ensure that all text within the plugin is existing in the json file
+- Ensure that all text within the plugin is existing in the JSON file
 
 --- 
-## Updating HTML and Gulp Files
+## Updating Files
 Once the CSS and language tab have been integrated into the plugin, the HTML and Gulp files will need to be updated to read the new CSS file. This can be done by updating the file path in the HTML file and adding the new CSS file to the Gulp file's watch task. 
 
 ### Technical Requirements
 - Update the HTML tags to read text strings from language bfString
-- Update the JS functionalities to use language get method when needed
+- Update the JS functionalities to use the language get method when needed
 - Update the HTML files to include the new file path for the CSS file
 - Add the new CSS file to the Gulp file's watch task to ensure changes are detected and compiled
 
 ## Testing
-Testing should be done to ensure that the plugin functions as expected after the CSS and language tab integration. This includes testing the language switching functionality and ensuring that all text within the plugin is translated correctly. 
+Testing should be done to ensure that the plugin functions as expected after the CSS and language tab integration. This includes testing the language-switching functionality and ensuring that all text within the plugin is translated correctly. 
