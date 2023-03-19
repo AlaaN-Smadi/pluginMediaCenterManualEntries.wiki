@@ -1,4 +1,3 @@
-# CSS Injection and Language Tab Integration
 
 ## 1. Plugin CSS Injection
 
