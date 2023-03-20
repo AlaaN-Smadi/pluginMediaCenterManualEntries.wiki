@@ -8,7 +8,6 @@ The goal of this project is to integrate CSS injection into plugins by merging a
 - Merge all CSS files into one file **"layout.css"**
 - Delete old CSS files to reduce clutter
 - Maintain compatibility with the existing plugin functionality
-- Provide documentation on how to update and maintain the CSS file
 
 ### Technical Requirements
 - Use a **Gulp build** tool to merge and minify CSS files
