@@ -2,7 +2,7 @@
 ## 1. Plugin CSS Injection
 
 ### Overview
-The goal of this project is to integrate CSS injection into plugins by merging all CSS files into one file and cleaning the code by deleting old files. This will improve the efficiency of the plugin and make it easier to maintain. 
+The goal of this project is to integrate CSS injection into plugins. This will make the plugin easier to maintain and provide the ability for admin to create custom css layouts. 
 
 ### Functional Requirements
 - Merge all CSS files into one file **"layout.css"**
