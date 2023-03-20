@@ -10,7 +10,7 @@ The goal of this project is to integrate CSS injection into plugins. This will m
 - Maintain compatibility with the existing plugin style
 
 ### Technical Requirements
-- Use a **Gulp build** tool to merge and minify CSS files
+- Update **Gulp** to reflect our changes 
 - Ensure that the new CSS file is loaded in the correct order for the plugin to function properly
 
 ## 2. Language Tab Integration
