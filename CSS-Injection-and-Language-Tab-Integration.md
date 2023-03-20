@@ -7,37 +7,39 @@ The goal of this project is to integrate CSS injection into plugins. This will m
 ### Functional Requirements
 - Merge all CSS files into one file **"layout.css"**
 - Delete old CSS files
-- Maintain compatibility with the existing plugin style
 
 ### Technical Requirements
 - Update **Gulp** to reflect our changes 
-- Ensure that the new CSS file is loaded in the correct order for the plugin to function properly
+- Ensure that the new CSS file is loaded in the correct order for the plugin
 
-## 2. Language Tab Integration
+## 2. Language Settings Integration
 
 ### Overview
-The goal of this project is to integrate a language tab into plugins by using SDK methods and bf.string, then update the init method. This will allow users to change widget text in the plugin interface. 
+The goal of this project is to integrate SDK Language Settings into plugins.
 
 ### Functional Requirements
-- Implement a language tab within the plugin interface
-- Use SDK methods to enable language functionalities
-- Ensure that all text within the plugin can be translated properly
+- Use SDK methods to enable language functionalities by adding all language strings to resources/languages.json, updating plugin.json and updating HTML tags to read "bfString" from the SDK Language Settings
+- Update the init method to load the correct language strings
 - **Maintain compatibility with the existing plugin functionality**
 
-### Technical Requirements
-- Utilize SDK methods and bf.string to enable language switching
-- Update the init method to load the correct language strings
-- Ensure that all text within the plugin is existing in the JSON file
+#### Plugins Lnaguage Structure
+| plugin              | language tag                | language JSON structure                                                                    |
+| ------------------- | --------------------------- | ------------------------------------------------------------------------------------------ |
+| MCM                 | `bfLanguageSettings_en-us`  | `{secctionName: {labels: {labelName: { title: "title text", defaultValue: "something"}}}}` |
+| Event               | `$bfLanguageSettings_en-US` | `{secctionName: {labels: {labelName: { title: "title text", defaultValue: "something"}}}}` |
+| document manager    | `$bfLanguageSettings_en-us` | `{secctionName: {labels: {labelName: { title: "title text", defaultValue: "something"}}}}` |
+| secure file manager | `$bfLanguageSettings_en-us` | `{secctionName: {labels: {labelName: { title: "title text", defaultValue: "something"}}}}` |
+
+- Target JSON Structure: `{sections: {secctionName: {labels: {labelName: { title: "title text", defaultValue: "something"}}}}}`
 
 --- 
 ## Updating Files
 Once the CSS and language tab have been integrated into the plugin, the HTML and Gulp files will need to be updated to read the new CSS file. This can be done by updating the file path in the HTML file and adding the new CSS file to the Gulp file's watch task. 
 
-### Technical Requirements
-- Update the HTML tags to read text strings from language bfString
-- Update the JS functionalities to use the language get method when needed
-- Update the HTML files to include the new file path for the CSS file
-- Add the new CSS file to the Gulp file's watch task to ensure changes are detected and compiled
+1. Update the HTML tags to show text strings from language bfString
+2. Update the HTML files to include the new file path for the CSS file
+3. Update the JS functionalities to use the language get method when needed
+4. Add the new CSS file to the Gulp file's watch task to ensure changes are detected and compiled
 
 ## Testing
 Testing should be done to ensure that the plugin functions as expected after the CSS and language tab integration. This includes testing the language-switching functionality and ensuring that all text within the plugin is translated correctly. 
