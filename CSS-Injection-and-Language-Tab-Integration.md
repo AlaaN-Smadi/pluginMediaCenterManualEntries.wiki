@@ -17,11 +17,6 @@ The goal of this project is to integrate CSS injection into plugins. This will m
 ### Overview
 The goal of this project is to integrate SDK Language Settings into plugins.
 
-### Changes
-1. Update the HTML tags to show text strings from language bfString
-2. Update the JS functionalities and init method to use the language get method when needed
-3. Remove old JS files
-
 #### Plugins Lnaguage Structure
 <table>
 <tr><td> plugin </td> <td> language tag </td> <td> Language JSON Structure </td> <td> Platfoem </td></tr>
