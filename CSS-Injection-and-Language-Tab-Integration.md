@@ -25,7 +25,9 @@ The goal of this project is to integrate SDK Language Settings into plugins.
 #### Plugins Lnaguage Architecture
 | plugin              | language tag                | language JSON Architecture                                                                 | Platfoem   |
 | ------------------- | --------------------------- | ------------------------------------------------------------------------------------------ | ---------- |
-| MCM                 | `bfLanguageSettings_en-us`  | `{secctionName: {labels: {labelName: { title: "title text", defaultValue: "something"}}}}` | AngularJS  |
+| MCM                 | `bfLanguageSettings_en-us`  | ```javascript
+ {secctionName: {labels: {labelName: { title: "title text", defaultValue: "something"}}}} 
+ ``` | AngularJS  |
 | Event               | `$bfLanguageSettings_en-US` | `{secctionName: {labels: {labelName: { title: "title text", defaultValue: "something"}}}}` | ReactJS    |
 | document manager    | `$bfLanguageSettings_en-us` | `{secctionName: {labels: {labelName: { title: "title text", defaultValue: "something"}}}}` | VanillaJS  |
 | secure file manager | `$bfLanguageSettings_en-us` | `{secctionName: {labels: {labelName: { title: "title text", defaultValue: "something"}}}}` | VanillaJS  |
