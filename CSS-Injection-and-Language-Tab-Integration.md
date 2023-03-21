@@ -111,13 +111,13 @@ The goal of this project is to integrate SDK Language Settings into plugins.
    - Add bfString attribute to HTML tags in all templates
 
 #### Platforms Shared Requirements
-- Update `init` method, where we are initialaizing the language strings 
-- Remove old language strings functionalities and files and replace them by SDK Language Settings
-- **Maintain compatibility with the existing plugin functionality**
 - Update plugin.json file to enable Language Settings by adding `language` Object with three properties: 
   - `enabled` as true value to enable the language 
   - `languageJsonPath` Relative path of languages.json file 
   - `tagName` to get the old language strings, but we should solve the difference in objects 
+- Update `init` method, where we are initialaizing the language strings 
+- Remove old language strings functionalities and files and replace them by SDK Language Settings
+- **Maintain compatibility with the existing plugin functionality**
 
 ---
 ## Testing
