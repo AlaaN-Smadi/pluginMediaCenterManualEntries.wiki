@@ -23,17 +23,85 @@ The goal of this project is to integrate SDK Language Settings into plugins.
 3. Remove old JS files
 
 #### Plugins Lnaguage Architecture
-| plugin              | language tag                | language JSON Architecture                                                                 | Platfoem   |
-| ------------------- | --------------------------- | ------------------------------------------------------------------------------------------ | ---------- |
-| MCM                 | `bfLanguageSettings_en-us`  | ```javascript
- {secctionName: {labels: {labelName: { title: "title text", defaultValue: "something"}}}} 
- ``` | AngularJS  |
-| Event               | `$bfLanguageSettings_en-US` | `{secctionName: {labels: {labelName: { title: "title text", defaultValue: "something"}}}}` | ReactJS    |
-| document manager    | `$bfLanguageSettings_en-us` | `{secctionName: {labels: {labelName: { title: "title text", defaultValue: "something"}}}}` | VanillaJS  |
-| secure file manager | `$bfLanguageSettings_en-us` | `{secctionName: {labels: {labelName: { title: "title text", defaultValue: "something"}}}}` | VanillaJS  |
+<table>
+<tr><td> plugin </td> <td> language tag </td> <td> Language JSON Architecture </td> <td> Platfoem </td></tr>
+<tr><td> MCM </td> <td> bfLanguageSettings_en-us  </td> 
+<td>
 
-- Target JSON Architecture: `{sections: {secctionName: {labels: {labelName: { title: "title text", defaultValue: "something"}}}}}`
-- **Maintain compatibility with the existing plugin functionality**
+ ```json
+{secctionName: {
+    labels: {
+        labelName: { 
+                title: "title text", 
+                defaultValue: "something"
+            }
+        }
+    }
+}
+```
+</td> <td> AngularJS </td></tr>
+<tr><td> Event               </td> <td> $bfLanguageSettings_en-US </td> 
+<td> 
+
+ ```json
+{secctionName: {
+    labels: {
+        labelName: { 
+                title: "title text", 
+                defaultValue: "something"
+            }
+        }
+    }
+}
+``` 
+</td> <td> ReactJS </td></tr>
+<tr><td> document manager    </td> <td> $bfLanguageSettings_en-us </td> 
+<td> 
+
+ ```json
+{secctionName: {
+    labels: {
+        labelName: { 
+                title: "title text", 
+                defaultValue: "something"
+            }
+        }
+    }
+}
+```
+ </td> <td> VanillaJS </td></tr>
+<tr><td> secure file manager </td> <td> $bfLanguageSettings_en-us </td> 
+<td> 
+
+ ```json
+{secctionName: {
+    labels: {
+        labelName: { 
+                title: "title text", 
+                defaultValue: "something"
+            }
+        }
+    }
+}
+```
+ </td> <td> VanillaJS </td></tr>
+</table>
+
+ ```javascript
+ // Target JSON Architecture
+
+{sections: {
+    secctionName: {
+        labels: {
+            labelName: { 
+                    title: "title text", 
+                    defaultValue: "something"
+                }
+            }
+        }
+    }
+}
+```
 
 ### Platforms Requirements
 1. **VanillaJS** 
@@ -46,6 +114,7 @@ The goal of this project is to integrate SDK Language Settings into plugins.
 #### Platforms Shared Requirements
 - Update `init` method, where we are initialaizing the language strings 
 - Remove old language strings functionalities and files and replace them by SDK Language Settings
+- **Maintain compatibility with the existing plugin functionality**
 
 ---
 ## Testing
