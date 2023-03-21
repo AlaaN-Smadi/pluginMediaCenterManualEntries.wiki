@@ -22,9 +22,9 @@ The goal of this project is to integrate SDK Language Settings into plugins.
 2. Update the JS functionalities and init method to use the language get method when needed
 3. Remove old JS files
 
-#### Plugins Lnaguage Architecture
+#### Plugins Lnaguage Structure
 <table>
-<tr><td> plugin </td> <td> language tag </td> <td> Language JSON Architecture </td> <td> Platfoem </td></tr>
+<tr><td> plugin </td> <td> language tag </td> <td> Language JSON Structure </td> <td> Platfoem </td></tr>
 <tr><td> MCM </td> <td> bfLanguageSettings_en-us  </td> 
 <td>
 
@@ -87,7 +87,7 @@ The goal of this project is to integrate SDK Language Settings into plugins.
  </td> <td> VanillaJS </td></tr>
 </table>
 
-#### Target JSON Architecture
+#### Target JSON Structure
 ```javascript
 {sections: {
     sectionKey: {
@@ -114,6 +114,10 @@ The goal of this project is to integrate SDK Language Settings into plugins.
 - Update `init` method, where we are initialaizing the language strings 
 - Remove old language strings functionalities and files and replace them by SDK Language Settings
 - **Maintain compatibility with the existing plugin functionality**
+- Update plugin.json file to enable Language Settings by adding `language` Object with three properties: 
+  - `enabled` as true value to enable the language 
+  - `languageJsonPath` Relative path of languages.json file 
+  - `tagName` to get the old language strings, but we should solve the difference in objects 
 
 ---
 ## Testing
