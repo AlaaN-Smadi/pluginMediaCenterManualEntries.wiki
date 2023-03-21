@@ -87,9 +87,8 @@ The goal of this project is to integrate SDK Language Settings into plugins.
  </td> <td> VanillaJS </td></tr>
 </table>
 
+#### Target JSON Architecture
 ```javascript
- // Target JSON Architecture
-
 {sections: {
     sectionKey: {
         labels: {
