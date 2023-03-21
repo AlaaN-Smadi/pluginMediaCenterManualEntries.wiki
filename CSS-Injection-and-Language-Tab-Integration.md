@@ -28,7 +28,7 @@ The goal of this project is to integrate SDK Language Settings into plugins.
 <tr><td> MCM </td> <td> bfLanguageSettings_en-us  </td> 
 <td>
 
- ```json
+```javascript
 {secctionName: {
     labels: {
         labelName: { 
@@ -43,7 +43,7 @@ The goal of this project is to integrate SDK Language Settings into plugins.
 <tr><td> Event               </td> <td> $bfLanguageSettings_en-US </td> 
 <td> 
 
- ```json
+```javascript
 {secctionName: {
     labels: {
         labelName: { 
@@ -58,7 +58,7 @@ The goal of this project is to integrate SDK Language Settings into plugins.
 <tr><td> document manager    </td> <td> $bfLanguageSettings_en-us </td> 
 <td> 
 
- ```json
+```javascript
 {secctionName: {
     labels: {
         labelName: { 
@@ -73,7 +73,7 @@ The goal of this project is to integrate SDK Language Settings into plugins.
 <tr><td> secure file manager </td> <td> $bfLanguageSettings_en-us </td> 
 <td> 
 
- ```json
+```javascript
 {secctionName: {
     labels: {
         labelName: { 
@@ -87,7 +87,7 @@ The goal of this project is to integrate SDK Language Settings into plugins.
  </td> <td> VanillaJS </td></tr>
 </table>
 
- ```javascript
+```javascript
  // Target JSON Architecture
 
 {sections: {
