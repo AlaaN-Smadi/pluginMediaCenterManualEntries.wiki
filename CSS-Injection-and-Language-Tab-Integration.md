@@ -29,9 +29,9 @@ The goal of this project is to integrate SDK Language Settings into plugins.
 <td>
 
 ```javascript
-{secctionName: {
+{sectionKey: {
     labels: {
-        labelName: { 
+        labelKey: { 
                 title: "title text", 
                 defaultValue: "something"
             }
@@ -44,9 +44,9 @@ The goal of this project is to integrate SDK Language Settings into plugins.
 <td> 
 
 ```javascript
-{secctionName: {
+{sectionKey: {
     labels: {
-        labelName: { 
+        labelKey: { 
                 title: "title text", 
                 defaultValue: "something"
             }
@@ -59,9 +59,9 @@ The goal of this project is to integrate SDK Language Settings into plugins.
 <td> 
 
 ```javascript
-{secctionName: {
+{sectionKey: {
     labels: {
-        labelName: { 
+        labelKey: { 
                 title: "title text", 
                 defaultValue: "something"
             }
@@ -74,9 +74,9 @@ The goal of this project is to integrate SDK Language Settings into plugins.
 <td> 
 
 ```javascript
-{secctionName: {
+{sectionKey: {
     labels: {
-        labelName: { 
+        labelKey: { 
                 title: "title text", 
                 defaultValue: "something"
             }
@@ -91,9 +91,9 @@ The goal of this project is to integrate SDK Language Settings into plugins.
  // Target JSON Architecture
 
 {sections: {
-    secctionName: {
+    sectionKey: {
         labels: {
-            labelName: { 
+            labelKey: { 
                     title: "title text", 
                     defaultValue: "something"
                 }
