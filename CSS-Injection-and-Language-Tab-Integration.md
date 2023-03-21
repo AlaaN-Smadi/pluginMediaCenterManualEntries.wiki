@@ -13,7 +13,7 @@ The goal of this project is to integrate CSS injection into plugins. This will m
 - Ensure that the new CSS file is loaded in the correct order for the plugin
 
 ### Edge Cases
-- Build in theme that used in libraries; videogular, videoJS, icons...
+- We are not going to include third parties libraries CSS files; videogular, videoJS...
 
 ## 2. Language Settings Integration
 
