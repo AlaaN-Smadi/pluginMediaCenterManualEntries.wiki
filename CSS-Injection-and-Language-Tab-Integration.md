@@ -19,22 +19,22 @@ The goal of this project is to integrate SDK Language Settings into plugins.
 
 #### Plugins Lnaguage Structure
      
-| plugin                  | language tag                   | Language Structure in db            | component handle compatibility state |
-| ----------------------- | ------------------------------ | ----------------------------------- | ------------------------------------ |
-| MCM                     | bfLanguageSettings_en-us       | `{sectionKey:{labelKey:{}}, ...}`   | handled                              |
-| Event                   | $bfLanguageSettings_en-US      | `{sectionKey:{labelKey:{}}, ...}`   | handled                              |
-| document manager        | $bfLanguageSettings_en-us      | `{sectionKey:{labelKey:{}}, ...}`   | handled                              |
-| secure file manager     | $bfLanguageSettings_en-us      | `{sectionKey:{labelKey:{}}, ...}`   | handled                              |
-| loyaltyPlugin           | $bfLanguageSettings_en-us      | `{sectionKey:{labelKey:{}}, ...}`   | handled                              |
-| notesPlugin             | $bfLanguageSettings_en-us      | `{sectionKey:{labelKey:{}}, ...}`   | handled                              |
-| kanbanBoardPlugin       | $bfLanguageSettings_en-us      | `{sectionKey:{labelKey:{}}, ...}`   | handled                              |
-| videoNotesPlugin        | $LanguageSettingTag_en-us      | `{labelKey:{}, ...}`                | Not Handled                          |
-| fileManagerPlugin       | No Language Tab - can be added | -----------                         | -----------                          |
-| taskManagerPlugin       | No Language Tab - can be added | -----------                         | -----------                          |
-| upVotePlugin            | No Language Tab - can be added | -----------                         | -----------                          |
-| pluginMediaCenterRSS    | No Language Tab - No need      | -----------                         | -----------                          |
-| outlineActionItemFolder | No Language Tab - No need      | -----------                         | -----------                          |
-| acknowledgementPlugin   | No Language Tab - No need      | -----------                         | -----------                          |
+| plugin                  | language tag                   | Language Structure in db            | compatible | remarks    |
+| ----------------------- | ------------------------------ | ----------------------------------- | ---------- | --         |
+| MCM                     | bfLanguageSettings_en-us       | `{sectionKey:{labelKey:{}}, ...}`   | Yes        |            |
+| Event                   | $bfLanguageSettings_en-US      | `{sectionKey:{labelKey:{}}, ...}`   | Yes        |            |
+| document manager        | $bfLanguageSettings_en-us      | `{sectionKey:{labelKey:{}}, ...}`   | Yes        |            |
+| secure file manager     | $bfLanguageSettings_en-us      | `{sectionKey:{labelKey:{}}, ...}`   | Yes        |            |
+| loyaltyPlugin           | $bfLanguageSettings_en-us      | `{sectionKey:{labelKey:{}}, ...}`   | Yes        |            |
+| notesPlugin             | $bfLanguageSettings_en-us      | `{sectionKey:{labelKey:{}}, ...}`   | Yes        |            |
+| kanbanBoardPlugin       | $bfLanguageSettings_en-us      | `{sectionKey:{labelKey:{}}, ...}`   | Yes        |            |
+| videoNotesPlugin        | $LanguageSettingTag_en-us      | `{labelKey:{}, ...}`                | No         |            |
+| fileManagerPlugin       | No Language Tab                | -----------                         | Yes        |can be added|
+| taskManagerPlugin       | No Language Tab                | -----------                         | Yes        |can be added|
+| upVotePlugin            | No Language Tab                | -----------                         | Yes        |can be added|
+| pluginMediaCenterRSS    | No Language Tab                | -----------                         | Yes        |No need     |
+| outlineActionItemFolder | No Language Tab                | -----------                         | Yes        |No need     |
+| acknowledgementPlugin   | No Language Tab                | -----------                         | Yes        |No need     |
 
 ### Platforms Requirements
 1. **VanillaJS** 
