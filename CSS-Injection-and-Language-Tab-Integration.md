@@ -7,10 +7,11 @@ The goal of this project is to integrate CSS injection into plugins. This will m
 ### Changes
 - Merge all CSS files into one file **"layout.css"**
 - Delete old CSS files
-
-### Requirements
+- clean up the HTML of removed files references
 - Update **Gulp** to reflect our changes 
-- Ensure that the new CSS file is loaded in the correct order for the plugin
+
+#### Note
+- Ensure that the new CSS file is loaded in the correct order for the plugin to work properly
 
 ## 2. Language Settings Integration
 
