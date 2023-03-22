@@ -19,7 +19,7 @@ The goal of this project is to integrate CSS injection into plugins. This will m
 ### Overview
 The goal of this project is to integrate SDK Language Settings into plugins.
 
-#### Plugins Lnaguage Structure
+#### Plugins current Lnaguage Structure
      
 | plugin                  | language tag                   | Language Structure in db            | compatible | remarks    |
 | ----------------------- | ------------------------------ | ----------------------------------- | ---------- | --         |
