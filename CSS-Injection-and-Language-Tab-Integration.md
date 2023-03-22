@@ -12,93 +12,29 @@ The goal of this project is to integrate CSS injection into plugins. This will m
 - Update **Gulp** to reflect our changes 
 - Ensure that the new CSS file is loaded in the correct order for the plugin
 
-### Edge Cases
-- We are not going to include third parties libraries CSS files; videogular, videoJS...
-
 ## 2. Language Settings Integration
 
 ### Overview
 The goal of this project is to integrate SDK Language Settings into plugins.
 
 #### Plugins Lnaguage Structure
-<table>
-<tr><td> plugin </td> <td> language tag </td> <td> Language JSON Structure </td> <td> Platfoem </td></tr>
-<tr><td> MCM </td> <td> bfLanguageSettings_en-us  </td> 
-<td>
-
-```javascript
-{sectionKey: {
-    labels: {
-        labelKey: { 
-                title: "title text", 
-                defaultValue: "something"
-            }
-        }
-    }
-}
-```
-</td> <td> AngularJS </td></tr>
-<tr><td> Event               </td> <td> $bfLanguageSettings_en-US </td> 
-<td> 
-
-```javascript
-{sectionKey: {
-    labels: {
-        labelKey: { 
-                title: "title text", 
-                defaultValue: "something"
-            }
-        }
-    }
-}
-``` 
-</td> <td> ReactJS </td></tr>
-<tr><td> document manager    </td> <td> $bfLanguageSettings_en-us </td> 
-<td> 
-
-```javascript
-{sectionKey: {
-    labels: {
-        labelKey: { 
-                title: "title text", 
-                defaultValue: "something"
-            }
-        }
-    }
-}
-```
- </td> <td> VanillaJS </td></tr>
-<tr><td> secure file manager </td> <td> $bfLanguageSettings_en-us </td> 
-<td> 
-
-```javascript
-{sectionKey: {
-    labels: {
-        labelKey: { 
-                title: "title text", 
-                defaultValue: "something"
-            }
-        }
-    }
-}
-```
- </td> <td> VanillaJS </td></tr>
-</table>
-
-#### Target JSON Structure
-```javascript
-{sections: {
-    sectionKey: {
-        labels: {
-            labelKey: { 
-                    title: "title text", 
-                    defaultValue: "something"
-                }
-            }
-        }
-    }
-}
-```
+     
+| plugin                  | language tag                   | Language Structure in db            | component handle compatibility state |
+| ----------------------- | ------------------------------ | ----------------------------------- | ------------------------------------ |
+| MCM                     | bfLanguageSettings_en-us       | `{sectionKey:{labelKey:{}}, ...}`   | handled                              |
+| Event                   | $bfLanguageSettings_en-US      | `{sectionKey:{labelKey:{}}, ...}`   | handled                              |
+| document manager        | $bfLanguageSettings_en-us      | `{sectionKey:{labelKey:{}}, ...}`   | handled                              |
+| secure file manager     | $bfLanguageSettings_en-us      | `{sectionKey:{labelKey:{}}, ...}`   | handled                              |
+| loyaltyPlugin           | $bfLanguageSettings_en-us      | `{sectionKey:{labelKey:{}}, ...}`   | handled                              |
+| notesPlugin             | $bfLanguageSettings_en-us      | `{sectionKey:{labelKey:{}}, ...}`   | handled                              |
+| kanbanBoardPlugin       | $bfLanguageSettings_en-us      | `{sectionKey:{labelKey:{}}, ...}`   | handled                              |
+| videoNotesPlugin        | $LanguageSettingTag_en-us      | `{labelKey:{}, ...}`                | Not Handled                          |
+| fileManagerPlugin       | No Language Tab - can be added | ----------------------------------- | ------------------------------------ |
+| taskManagerPlugin       | No Language Tab - can be added | ----------------------------------- | ------------------------------------ |
+| upVotePlugin            | No Language Tab - can be added | ----------------------------------- | ------------------------------------ |
+| pluginMediaCenterRSS    | No Language Tab - No need      | ----------------------------------- | ------------------------------------ |
+| outlineActionItemFolder | No Language Tab - No need      | ----------------------------------- | ------------------------------------ |
+| acknowledgementPlugin   | No Language Tab - No need      | ----------------------------------- | ------------------------------------ |
 
 ### Platforms Requirements
 1. **VanillaJS** 
