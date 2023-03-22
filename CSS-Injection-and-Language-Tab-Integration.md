@@ -29,12 +29,12 @@ The goal of this project is to integrate SDK Language Settings into plugins.
 | notesPlugin             | $bfLanguageSettings_en-us      | `{sectionKey:{labelKey:{}}, ...}`   | handled                              |
 | kanbanBoardPlugin       | $bfLanguageSettings_en-us      | `{sectionKey:{labelKey:{}}, ...}`   | handled                              |
 | videoNotesPlugin        | $LanguageSettingTag_en-us      | `{labelKey:{}, ...}`                | Not Handled                          |
-| fileManagerPlugin       | No Language Tab - can be added | ----------------------------------- | ------------------------------------ |
-| taskManagerPlugin       | No Language Tab - can be added | ----------------------------------- | ------------------------------------ |
-| upVotePlugin            | No Language Tab - can be added | ----------------------------------- | ------------------------------------ |
-| pluginMediaCenterRSS    | No Language Tab - No need      | ----------------------------------- | ------------------------------------ |
-| outlineActionItemFolder | No Language Tab - No need      | ----------------------------------- | ------------------------------------ |
-| acknowledgementPlugin   | No Language Tab - No need      | ----------------------------------- | ------------------------------------ |
+| fileManagerPlugin       | No Language Tab - can be added | -----------                         | -----------                          |
+| taskManagerPlugin       | No Language Tab - can be added | -----------                         | -----------                          |
+| upVotePlugin            | No Language Tab - can be added | -----------                         | -----------                          |
+| pluginMediaCenterRSS    | No Language Tab - No need      | -----------                         | -----------                          |
+| outlineActionItemFolder | No Language Tab - No need      | -----------                         | -----------                          |
+| acknowledgementPlugin   | No Language Tab - No need      | -----------                         | -----------                          |
 
 ### Platforms Requirements
 1. **VanillaJS** 
