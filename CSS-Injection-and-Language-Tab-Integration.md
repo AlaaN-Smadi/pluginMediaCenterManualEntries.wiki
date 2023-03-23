@@ -22,12 +22,12 @@ The goal of this project is to integrate SDK Language Settings into plugins.
 #### Plugins current Lnaguage Structure and Compatibility 
      
 | plugin                  | language tag                   | Language Structure in db            | compatible | remarks    |
-| ----------------------- | ------------------------------ | ----------------------------------- | ---------- | --         |
+| ----------------------- | ------------------------------ | ----------------------------------- | ---------- | ---------- |
 | MCM                     | bfLanguageSettings_en-us       | `{sectionKey:{labelKey:{}}, ...}`   | Yes        |            |
 | Event                   | $bfLanguageSettings_en-US      | `{sectionKey:{labelKey:{}}, ...}`   | Yes        |            |
 | document manager        | $bfLanguageSettings_en-us      | `{sectionKey:{labelKey:{}}, ...}`   | Yes        |            |
 | secure file manager     | $bfLanguageSettings_en-us      | `{sectionKey:{labelKey:{}}, ...}`   | Yes        |            |
-| loyaltyPlugin           | $bfLanguageSettings_en-us      | `{sectionKey:{labelKey:{}}, ...}`   | Yes        |            |
+| onDemandPlugin          | remorozsxLanguageStrings_en-us | `{sectionKey:{labelKey:{}}, ...}`   | Yes        |            |
 | notesPlugin             | $bfLanguageSettings_en-us      | `{sectionKey:{labelKey:{}}, ...}`   | Yes        |            |
 | kanbanBoardPlugin       | $bfLanguageSettings_en-us      | `{sectionKey:{labelKey:{}}, ...}`   | Yes        |            |
 | videoNotesPlugin        | $LanguageSettingTag_en-us      | `{labelKey:{}, ...}`                | No         |            |
