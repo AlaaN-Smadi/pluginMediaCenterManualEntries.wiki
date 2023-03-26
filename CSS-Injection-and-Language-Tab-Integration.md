@@ -23,14 +23,14 @@ The goal of this project is to integrate SDK Language Settings into plugins.
      
 | plugin                  | language tag                   | Language Structure in db            | compatible | remarks    |
 | ----------------------- | ------------------------------ | ----------------------------------- | ---------- | ---------- |
-| MCM                     | bfLanguageSettings_en-us       | `{sectionKey:{labelKey:{}}, ...}`   | Yes        |            |
-| Event                   | $bfLanguageSettings_en-US      | `{sectionKey:{labelKey:{}}, ...}`   | Yes        |            |
 | document manager        | $bfLanguageSettings_en-us      | `{sectionKey:{labelKey:{}}, ...}`   | Yes        |            |
 | secure file manager     | $bfLanguageSettings_en-us      | `{sectionKey:{labelKey:{}}, ...}`   | Yes        |            |
 | onDemandPlugin          | remorozsxLanguageStrings_en-us | `{sectionKey:{labelKey:{}}, ...}`   | Yes        |            |
 | notesPlugin             | $bfLanguageSettings_en-us      | `{sectionKey:{labelKey:{}}, ...}`   | Yes        |            |
 | kanbanBoardPlugin       | $bfLanguageSettings_en-us      | `{sectionKey:{labelKey:{}}, ...}`   | Yes        |            |
-| videoNotesPlugin        | $LanguageSettingTag_en-us      | `{labelKey:{}, ...}`                | No         |            |
+| videoNotesPlugin        | $LanguageSettingTag_en-us      | `{labelKey:{}, ...}`                | No         | css injection not compatible |
+| MCM                     | bfLanguageSettings_en-us       | `{sectionKey:{labelKey:{}}, ...}`   | Yes        | css injection not compatible |
+| Event                   | $bfLanguageSettings_en-US      | `{sectionKey:{labelKey:{}}, ...}`   | Yes        |            |
 | fileManagerPlugin       | No Language Tab                | -----------                         | Yes        |can be added|
 | taskManagerPlugin       | No Language Tab                | -----------                         | Yes        |can be added|
 | upVotePlugin            | No Language Tab                | -----------                         | Yes        |can be added|
