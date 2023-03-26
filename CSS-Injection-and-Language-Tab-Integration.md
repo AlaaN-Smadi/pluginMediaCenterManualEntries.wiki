@@ -28,9 +28,9 @@ The goal of this project is to integrate SDK Language Settings into plugins.
 | onDemandPlugin          | remorozsxLanguageStrings_en-us | `{sectionKey:{labelKey:{}}, ...}`   | Yes        |            |
 | notesPlugin             | $bfLanguageSettings_en-us      | `{sectionKey:{labelKey:{}}, ...}`   | Yes        |            |
 | kanbanBoardPlugin       | $bfLanguageSettings_en-us      | `{sectionKey:{labelKey:{}}, ...}`   | Yes        |            |
-| videoNotesPlugin        | $LanguageSettingTag_en-us      | `{labelKey:{}, ...}`                | No         | css injection not compatible |
+| videoNotesPlugin        | $LanguageSettingTag_en-us      | `{labelKey:{}, ...}`                | No         |            |
 | MCM                     | bfLanguageSettings_en-us       | `{sectionKey:{labelKey:{}}, ...}`   | Yes        | css injection not compatible |
-| Event                   | $bfLanguageSettings_en-US      | `{sectionKey:{labelKey:{}}, ...}`   | Yes        |            |
+| Event                   | $bfLanguageSettings_en-US      | `{sectionKey:{labelKey:{}}, ...}`   | Yes        | css injection not compatible |
 | fileManagerPlugin       | No Language Tab                | -----------                         | Yes        |can be added|
 | taskManagerPlugin       | No Language Tab                | -----------                         | Yes        |can be added|
 | upVotePlugin            | No Language Tab                | -----------                         | Yes        |can be added|
