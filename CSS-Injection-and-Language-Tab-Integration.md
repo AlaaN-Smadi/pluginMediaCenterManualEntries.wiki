@@ -19,7 +19,17 @@ The goal of this project is to integrate CSS injection into plugins. This will m
 ### Overview
 The goal of this project is to integrate SDK Language Settings into plugins.
 
-#### Plugins current Lnaguage Structure and Compatibility 
+#### Requirements
+- Add `bfString` attribute to HTML tags in the HTML file and all elements that are dinamicly injected
+- Use `buildfire.language.get(options, callback)` for component calls, like toast ...
+- Update plugin.json file to enable Language Settings by adding `language` Object 
+- Update `init` method, where we are initialaizing the plugin, so we excute everything inside the callback of `buildfire.language.onStringsReady`
+- clean up the code: Remove old language strings functionalities, files and references
+
+#### Note
+- In current sprint all selected plugins have a compatible db structure and we could ensure the backward compatibility by assigning `language.tagName` property in plugin.json with the old db tag
+
+#### Plugins current Lnaguage and CSS backward Compatibility 
      
 | plugin                  | language tag                   | Language Structure in db            | compatible | remarks    |
 | ----------------------- | ------------------------------ | ----------------------------------- | ---------- | ---------- |
@@ -38,16 +48,6 @@ The goal of this project is to integrate SDK Language Settings into plugins.
 | outlineActionItemFolder | No Language Tab                | -----------                         | Yes        |No need     |
 | acknowledgementPlugin   | No Language Tab                | -----------                         | Yes        |No need     |
 
-
-#### Note
-- In current sprint all selected plugins have a compatible db structure and we could ensure the backward compatibility by assigning `language.tagName` property in plugin.json with the old db tag
-
-#### Requirements
-- Add `bfString` attribute to HTML tags in the HTML file and all elements that are dinamicly injected
-- Use `buildfire.language.get(options, callback)` for component calls, like toast ...
-- Update plugin.json file to enable Language Settings by adding `language` Object 
-- Update `init` method, where we are initialaizing the plugin, so we excute everything inside the callback of `buildfire.language.onStringsReady`
-- clean up the code: Remove old language strings functionalities, files and references
 
 ## Testing
 Testing should ensure that all language strings are loaded correctly and all css styles are correctly applied 
