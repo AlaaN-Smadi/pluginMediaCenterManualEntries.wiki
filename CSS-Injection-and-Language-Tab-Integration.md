@@ -13,6 +13,7 @@ The goal of this project is to integrate CSS injection into plugins. This will m
 #### Note
 - Ensure that the new CSS file is loaded in the correct order for the plugin to work properly
 - We will not include third party libraries css files.
+- In current sprint we are only including backward compatible plugins (they don't previously have layouts or layouts have a compatible db structure )
 
 ## 2. Language Settings Integration
 
