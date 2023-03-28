@@ -31,24 +31,52 @@ The goal of this project is to integrate SDK Language Settings into plugins.
 - In current sprint all selected plugins have a compatible db structure and we could ensure the backward compatibility by assigning `language.tagName` property in plugin.json with the old db tag
 
 #### Plugins current Lnaguage and CSS backward Compatibility 
-     
-| plugin                  | language tag                   | Language Structure in db            | compatible | remarks    |
-| ----------------------- | ------------------------------ | ----------------------------------- | ---------- | ---------- |
-| document manager        | $bfLanguageSettings_en-us      | `{sectionKey:{labelKey:{}}, ...}`   | Yes        |            |
-| secure file manager     | $bfLanguageSettings_en-us      | `{sectionKey:{labelKey:{}}, ...}`   | Yes        |            |
-| onDemandPlugin          | remorozsxLanguageStrings_en-us | `{sectionKey:{labelKey:{}}, ...}`   | Yes        |            |
-| notesPlugin             | $bfLanguageSettings_en-us      | `{sectionKey:{labelKey:{}}, ...}`   | Yes        |            |
-| kanbanBoardPlugin       | $bfLanguageSettings_en-us      | `{sectionKey:{labelKey:{}}, ...}`   | Yes        |            |
-| videoNotesPlugin        | $LanguageSettingTag_en-us      | `{labelKey:{}, ...}`                | No         |            |
-| MCM                     | bfLanguageSettings_en-us       | `{sectionKey:{labelKey:{}}, ...}`   | Yes        | css injection not compatible |
-| Event                   | $bfLanguageSettings_en-US      | `{sectionKey:{labelKey:{}}, ...}`   | Yes        | css injection not compatible |
-| fileManagerPlugin       | No Language Tab                | -----------                         | Yes        |can be added|
-| taskManagerPlugin       | No Language Tab                | -----------                         | Yes        |can be added|
-| upVotePlugin            | No Language Tab                | -----------                         | Yes        |can be added|
-| pluginMediaCenterRSS    | No Language Tab                | -----------                         | Yes        |No need     |
-| outlineActionItemFolder | No Language Tab                | -----------                         | Yes        |No need     |
-| acknowledgementPlugin   | No Language Tab                | -----------                         | Yes        |No need     |
 
+```javascript
+// expected language db structure
+{
+    strings:{
+        sectionKey:{
+            labelKey:{}, ...
+        }, ...
+    }
+    // or
+    sectionKey:{
+        labelKey:{}, ...
+    }, ...
+}
+```
+
+```javascript
+// expected layout db structure
+{
+    design:{
+        selectedLayout:{},
+    },
+    // or
+    {
+        selectedLayout:{},
+    }
+}
+```
+
+| plugin                  | language tag                   | Language Structure stored in db     | Layout Structure stored in db                     | compatible | remarks    |
+| ----------------------- | ------------------------------ | ----------------------------------- | ------------------------------------------------- | ---------- | ---------- |
+| document manager        | $bfLanguageSettings_en-us      | `{sectionKey:{labelKey:{}}, ...}`   | -----------                                       | Yes        | ----       |
+| secure file manager     | $bfLanguageSettings_en-us      | `{sectionKey:{labelKey:{}}, ...}`   | -----------                                       | Yes        | ----       |
+| onDemandPlugin          | remorozsxLanguageStrings_en-us | `{sectionKey:{labelKey:{}}, ...}`   | -----------                                       | Yes        | ----       |
+| notesPlugin             | $bfLanguageSettings_en-us      | `{sectionKey:{labelKey:{}}, ...}`   | -----------                                       | Yes        | ----       |
+| LMS                     | $bfLanguageSettings_en-us      | `{sectionKey:{labelKey:{}}, ...}`   | -----------                                       | Yes        | ----       |
+| kanbanBoardPlugin       | $bfLanguageSettings_en-us      | `{sectionKey:{labelKey:{}}, ...}`   | -----------                                       | Yes        | ----       |
+| videoNotesPlugin        | $LanguageSettingTag_en-us      | `{labelKey:{}, ...}`                | -----------                                       | No         | messing sectionKey in language                   |
+| MCM                     | bfLanguageSettings_en-us       | `{sectionKey:{labelKey:{}}, ...}`   | `{design:{listLayout:"", itemLayout:""}, ...}`    | No         | two layouts stored in db, and both are strings   |
+| Event                   | $bfLanguageSettings_en-US      | `{sectionKey:{labelKey:{}}, ...}`   | `{itemLayout:""}`                    | No         | layout is stored id db as a string with defferent property name |
+| fileManagerPlugin       | No Language Tab                | -----------                         | -----------                                       | Yes        |can be added|
+| taskManagerPlugin       | No Language Tab                | -----------                         | -----------                                       | Yes        |can be added|
+| upVotePlugin            | No Language Tab                | -----------                         | -----------                                       | Yes        |can be added|
+| pluginMediaCenterRSS    | No Language Tab                | -----------                         | `{design:{listLayout:"", itemLayout:""}, ...}`    | No         | two layouts stored in db, and both are strings   |
+| acknowledgementPlugin   | No Language Tab                | -----------                         | -----------                                       | Yes        |No need     |
+| outlineActionItemFolder | No Language Tab                | -----------                         | -----------                                       | Yes        |No need     |
 
 ## Testing
 Testing should ensure that all language strings are loaded correctly and all css styles are correctly applied 
