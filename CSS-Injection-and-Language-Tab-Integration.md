@@ -60,23 +60,23 @@ The goal of this project is to integrate SDK Language Settings into plugins.
 }
 ```
 
-| plugin                  | language tag                     | compatible                                                               | remarks                                                         |
-| ----------------------- | -------------------------------- | ------------------------------------------------------------------------ | --------------------------------------------------------------- |
-| document manager        | `$bfLanguageSettings_en-us`      | Yes                                                                      | ----                                                            |
-| secure file manager     | `$bfLanguageSettings_en-us`      | Yes                                                                      | ----                                                            |
-| onDemandPlugin          | `remorozsxLanguageStrings_en-us` | Yes                                                                      | ----                                                            |
-| notesPlugin             | `$bfLanguageSettings_en-us`      | Yes                                                                      | ----                                                            |
-| LMS                     | `$bfLanguageSettings_en-us`      | Yes                                                                      | ----                                                            |
-| kanbanBoardPlugin       | `$bfLanguageSettings_en-us`      | Yes                                                                      | ----                                                            |
-| fileManagerPlugin       | No Language Tab                  | Yes                                                                      | can be added                                                    |
-| taskManagerPlugin       | No Language Tab                  | Yes                                                                      | can be added                                                    |
-| upVotePlugin            | No Language Tab                  | Yes                                                                      | can be added                                                    |
-| acknowledgementPlugin   | No Language Tab                  | Yes                                                                      | No need                                                         |
-| outlineActionItemFolder | No Language Tab                  | Yes                                                                      | No need                                                         |
-| videoNotesPlugin        | `$LanguageSettingTag_en-us`      | No                                                                       | messing sectionKey in language                                  |
-| MCM                     | `bfLanguageSettings_en-us`       | No                                                                       | two layouts stored in db, and both are strings                  |
-| Event                   | `$bfLanguageSettings_en-US`      | No                                                                       | layout is stored id db as a string with defferent property name |
-| pluginMediaCenterRSS    | No Language Tab                  | No                                                                       | two layouts stored in db, and both are strings                  |
+| plugin                  | language tag                     | design tag    | compatible | remarks                                                         |
+| ----------------------- | -------------------------------- | ------------- | ---------- | --------------------------------------------------------------- |
+| document manager        | `$bfLanguageSettings_en-us`      | No Design Tab | Yes        | ----                                                            |
+| secure file manager     | `$bfLanguageSettings_en-us`      | No Design Tab | Yes        | ----                                                            |
+| onDemandPlugin          | `remorozsxLanguageStrings_en-us` | No Design Tab | Yes        | ----                                                            |
+| notesPlugin             | `$bfLanguageSettings_en-us`      | No Design Tab | Yes        | ----                                                            |
+| LMS                     | `$bfLanguageSettings_en-us`      | No Design Tab | Yes        | ----                                                            |
+| kanbanBoardPlugin       | `$bfLanguageSettings_en-us`      | No Design Tab | Yes        | ----                                                            |
+| fileManagerPlugin       | No Language Tab                  | No Design Tab | Yes        | language could be added                                         |
+| taskManagerPlugin       | No Language Tab                  | No Design Tab | Yes        | language could be added                                         |
+| upVotePlugin            | No Language Tab                  | No Design Tab | Yes        | language could be added                                         |
+| acknowledgementPlugin   | No Language Tab                  | No Design Tab | Yes        | No need to add language                                         |
+| outlineActionItemFolder | No Language Tab                  | `Settings`    | Yes        | No need to add language                                         |
+| pluginMediaCenterRSS    | No Language Tab                  | `RssFeedInfo` | No         | two layouts stored in db, and both are strings                  |
+| videoNotesPlugin        | `$LanguageSettingTag_en-us`      | No Design Tab | No         | messing sectionKey in language                                  |
+| MCM                     | `bfLanguageSettings_en-us`       | `MediaCenter` | No         | two layouts stored in db, and both are strings                  |
+| Event                   | `$bfLanguageSettings_en-US`      | `eventDesign` | No         | layout is stored id db as a string with defferent property name |
 
 ## Testing
 Testing should ensure that all language strings are loaded correctly and all css styles are correctly applied 
